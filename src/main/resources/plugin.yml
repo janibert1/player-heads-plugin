@@ -1,0 +1,5 @@
+name: PlayerHeads
+version: 1.0
+main: nl.jdries.playerheads.PlayerHeadsPlugin
+api-version: "1.21"
+description: Players drop their own head on death
